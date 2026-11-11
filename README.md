@@ -5,17 +5,8 @@
 > *Mission: Open, measurable, self-improving AI systems — where autonomous agents loop, compress, and route without losing provenance or going dark.*
 
 <p align="left">
-  <a href="https://www.codewars.com/users/peterlodri-sec" title="Codewars — peterlodri-sec (large)">
-    <img src="./badges/codewars-large.svg" alt="Codewars Dark Badge (large) — peterlodri-sec" height="40" />
-  </a>
-</p>
-<p align="left">
-  <a href="https://www.codewars.com/users/peterlodri-sec" title="Codewars — peterlodri-sec (small)">
-    <img src="./badges/codewars-small.svg" alt="Codewars Dark Badge (small) — peterlodri-sec" height="24" />
-  </a>
-  &nbsp;
-  <a href="https://www.codewars.com/users/peterlodri-sec" title="Codewars — peterlodri-sec (micro)">
-    <img src="./badges/codewars-micro.svg" alt="Codewars Dark Badge (micro) — peterlodri-sec" height="20" />
+  <a href="[https://www.codewars.com/users/peterlodri-sec](https://www.codewars.com/users/peterlodri-sec/badges/large)" title="Codewars — peterlodri-sec (large)">
+    <img src="https://www.codewars.com/users/peterlodri-sec/badges/large" alt="Codewars Dark Badge (large) — peterlodri-sec" height="40" />
   </a>
 </p>
 
