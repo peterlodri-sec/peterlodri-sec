@@ -20,7 +20,7 @@ Every project, book, poem, art series, and open-source engine flows through the 
 | :--- | :--- | :--- |
 | **Payhip Bookstore (`$2.99–$7.99`)** | **The Sovereign Library & OmniLLL Studio** — instant DRM-free digital editions: **[\$3.99 Complete Novel (Ch. 1–11 EPUB + 6×9 PDF)](https://payhip.com/b/16bex)**, **[\$2.99 Red Book Legendarium & 12 Plates](https://payhip.com/b/SNTXd)**, **[\$7.99 Collector's Audiobook Pack (22 EN/HU `.m4a` + EPUB + PDF)](https://payhip.com/b/YKLJv)** | [payhip.com/64KilobyteFoundation](https://payhip.com/64KilobyteFoundation) |
 | **Substack Serial & Dispatch** | **Free Chapter 1** of *The 64-Kilobyte Foundation*, serialized chapters, audio notes & systems essays | [peterlodri.substack.com](https://peterlodri.substack.com) |
-| **Poems, Sovereign Library & Art** | Bilingual poetry, *Dyad Diary*, early library drafts & 3:2 art plates (*Patreon creator launch + GitHub patronage lane*) | [pocoo.vaked.dev/support](https://pocoo.vaked.dev/support/) |
+| **Patreon (Poems, Library & Art)** | Bilingual EN/HU poetry, *Dyad Diary*, early library drafts & 3:2 art/manga plates (`$3 / $7 / $15` live tiers) | [patreon.com/c/TheSoverignLibrary](https://www.patreon.com/c/TheSoverignLibrary) · [Support](https://pocoo.vaked.dev/support/) |
 | **GitHub Sponsors** | Monthly tiers (`$3` / `$9` / `$27`+) backing open-source Rust tooling, compression models & sovereign infrastructure | [github.com/sponsors/peterlodri-sec](https://github.com/sponsors/peterlodri-sec) |
 | **Physical Prints, Merch & Crypto** | 8K archival Giclée prints, organic apparel, 24-bit audio masters & ETH/SOL checkout | [store.vaked.dev](https://store.vaked.dev) |
 | **Direct Tips** | One-off appreciation & studio tea fuel | [Ko-fi](https://ko-fi.com/J2T825CQBE) · [Revolut](https://revolut.me/peterjs8be) · [Wise](https://wise.com/pay/business/lodripeterjozsef) |
@@ -32,7 +32,7 @@ Every project, book, poem, art series, and open-source engine flows through the 
 ## The Constellation — `*.vaked.dev` Live Surfaces
 
 - **[pocoo.vaked.dev](https://pocoo.vaked.dev)** — Sovereign AI research blog, monographs & citations
-- **[pocoo.vaked.dev/demos/book/](https://pocoo.vaked.dev/demos/book/)** — **The Sovereign Library (215+ Works)**: WASM ternary search + *The 64-Kilobyte Foundation* free Chapter 1 hub ([Series Page](https://pocoo.vaked.dev/demos/book/64kb-foundation))
+- **[pocoo.vaked.dev/demos/book/](https://pocoo.vaked.dev/demos/book/)** — **The Sovereign Library (216+ Works)**: WASM ternary search + *The 64-Kilobyte Foundation* free Chapter 1 hub ([Series Page](https://pocoo.vaked.dev/demos/book/64kb-foundation))
 - **[pocoo.vaked.dev/support/](https://pocoo.vaked.dev/support/)** — Unified support & storefront routing page
 - **[store.vaked.dev](https://store.vaked.dev)** — Archival 8K Giclée prints, apparel, vinyl & Payhip digital spotlight
 - **[lovetta.vaked.dev](https://lovetta.vaked.dev)** — Ed25519 Sovereign Key gateway & God Mode constellation pass
@@ -74,6 +74,7 @@ Every project, book, poem, art series, and open-source engine flows through the 
 ## Community & Open Access
 
 * 🐙 **GitHub**: [github.com/peterlodri-sec](https://github.com/peterlodri-sec) · [github.com/8b-is](https://github.com/8b-is)
+* 🎨 **Patreon**: [patreon.com/c/TheSoverignLibrary](https://www.patreon.com/c/TheSoverignLibrary)
 * 🛍️ **Payhip Bookstore**: [payhip.com/64KilobyteFoundation](https://payhip.com/64KilobyteFoundation)
 * ✉️ **Substack**: [peterlodri.substack.com](https://peterlodri.substack.com)
 * 🌐 **Portal & Books**: [peterl.dev](https://peterl.dev) · [pocoo.vaked.dev](https://pocoo.vaked.dev) · [store.vaked.dev](https://store.vaked.dev)
